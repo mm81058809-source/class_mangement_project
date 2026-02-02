@@ -17,3 +17,8 @@ api.interceptors.request.use((config) => {
 });
 
 export default api;
+
+/node_modules
+/target
+.env
+.DS_Store
